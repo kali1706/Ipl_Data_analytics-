@@ -2,7 +2,7 @@
 
 A comprehensive IPL (Indian Premier League) data analytics project built using Power BI to explore cricket data, uncover insights, and visualize player & team performance.
 ________________________________________
-![Dashboard Screenshot](images/dashboard.png)
+![Dashboard Screenshot](image/dashboard.png)
 ________________________________________
 # Project Overview
 This project analyzes IPL matches, players, and team statistics to provide actionable insights for fans, analysts, and teams. It includes interactive dashboards, data visualizations, and detailed analytics.
