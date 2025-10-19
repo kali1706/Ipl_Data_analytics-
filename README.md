@@ -10,7 +10,7 @@ Key Objectives:
 •	Explore player statistics like strike rates, economy rates, and averages
 •	Visualize trends in runs, wickets, and boundaries
 ________________________________________
-🧩 Features
+🧩 FeatureS
 •	Interactive Power BI Reports (.pbix)
 •	Cleaned IPL datasets (matches, players, teams, scores)
 •	Data transformations & DAX measures for advanced analytics
